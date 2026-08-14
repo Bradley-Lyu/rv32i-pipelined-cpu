@@ -1,0 +1,6 @@
+{
+  "case": "jump_safety_repro",
+  "instr_count_static": 22,
+  "instr_count_dynamic": 17,
+  "max_cycles": 222
+}

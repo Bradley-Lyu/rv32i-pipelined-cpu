@@ -1,0 +1,44 @@
+[
+  {
+    "case": "stress_case_1",
+    "seed": 324478056,
+    "instr_count_static": 87,
+    "instr_count_dynamic": 101,
+    "max_cycles": 726
+  },
+  {
+    "case": "stress_case_2",
+    "seed": 324544107,
+    "instr_count_static": 90,
+    "instr_count_dynamic": 104,
+    "max_cycles": 744
+  },
+  {
+    "case": "stress_case_3",
+    "seed": 324610158,
+    "instr_count_static": 92,
+    "instr_count_dynamic": 111,
+    "max_cycles": 786
+  },
+  {
+    "case": "stress_case_4",
+    "seed": 324676209,
+    "instr_count_static": 90,
+    "instr_count_dynamic": 109,
+    "max_cycles": 774
+  },
+  {
+    "case": "stress_case_5",
+    "seed": 324742260,
+    "instr_count_static": 89,
+    "instr_count_dynamic": 113,
+    "max_cycles": 798
+  },
+  {
+    "case": "stress_case_6",
+    "seed": 324808311,
+    "instr_count_static": 93,
+    "instr_count_dynamic": 112,
+    "max_cycles": 792
+  }
+]

@@ -1,0 +1,35 @@
+# HDL build and simulation output
+build/
+*.vvp
+*.vcd
+*.fst
+*.fsdb
+*.wdb
+*.jou
+*.log
+*.out
+simv
+
+# Vivado-generated content
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.xpr
+
+# Local/editor files
+.vscode/
+.idea/
+*.swp
+*.tmp
+*~
+Thumbs.db
+.DS_Store
+
+# Archives and native executables
+*.zip
+*.7z
+*.exe

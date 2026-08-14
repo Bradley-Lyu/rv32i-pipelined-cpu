@@ -1,0 +1,22 @@
+addi x20, x0, 64
+addi x30, x0, 0
+addi x6, x0, 5
+jal x26, jal_target
+addi x30, x30, 9
+addi x5, x26, 4
+jal x0, jal_x0_target
+addi x30, x30, 11
+addi x6, x6, 3
+jal x26, pc_anchor
+addi x30, x30, 13
+addi x26, x26, 0
+jalr x27, 0(x26)
+addi x30, x30, 21
+addi x7, x27, 0
+sw x5, 32(x20)
+sw x6, 36(x20)
+sw x7, 40(x20)
+lw x8, 32(x20)
+lw x9, 36(x20)
+lw x10, 40(x20)
+jal x0, done
